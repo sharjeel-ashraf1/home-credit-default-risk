@@ -1,6 +1,6 @@
-pandas
-numpy
-scikit-learn
-matplotlib
-seaborn
-jupyter
+pandas==3.0.6
+numpy==2.4.6
+scikit-learn==1.9.1
+matplotlib==3.11.2
+seaborn==0.13.2
+ipykernel==7.3.0
